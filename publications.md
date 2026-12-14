@@ -28,6 +28,8 @@ permalink: /publications/
 
 # Preprints
 
+* **Bách Phan-Tất.** “The Semantic Structure of Frame-Based Embedding Spaces.” arXiv preprint, 2026. [arXiv](https://arxiv.org/abs/2612.17773)
+
 * **Bách Phan-Tất. "Visualising Conceptual Change through Discourse: A graph – based strategy"** XSci preprint, 2026. [XSci](https://xsci.com/preprint/doi/10.66977/xsci.2611.003i)
 
 * **Bách Phan-Tất, Kris Heylen, Dirk Geeraerts, Stefano De Pascale, Tung Kieu, and Dirk Speelman.** “The
