@@ -22,7 +22,7 @@ Outside research, my main interests are martial arts and classical singing.
 
 My main research interests are:
 
-* **Interpretable, theory-driven computational modelling of semantics and semantic change** ([Dependency-Conditioned Embeddings](https://arxiv.org/abs/2611.25909); [Transparent Semantic Change Detection](https://aclanthology.org/2026.lchange-1.8/); [ReFRAME or Remain](https://aclanthology.org/2026.starsem-conference.5/)).
+* **Interpretable, theory-driven computational modelling of semantics and semantic change** ([Frame-Based Embeddings](https://arxiv.org/abs/2612.17773); [Dependency-Conditioned Embeddings](https://arxiv.org/abs/2611.25909); [Transparent Semantic Change Detection](https://aclanthology.org/2026.lchange-1.8/); [ReFRAME or Remain](https://aclanthology.org/2026.starsem-conference.5/)).
 * **Research softwares and tools for linguistic analysis** ([SynFlow](https://arxiv.org/abs/2608.19472), [Visualising Discourse](https://xsci.com/manuscript/c78a9e1a-ab34-4635-9461-e20eb771165f)).
 * **Datasets, benchmarks & resources** ([Evaluating the Evaluator](https://doi.org/10.5334/johd.547))
 * **Interdisciplinary applications** ([Methods, Data, and Conceptual Change](https://doi.org/10.5334/johd.554); [Discursive Parallels of the Chemical Revolution](https://www.transcript-verlag.de/chunk_detail_seite.php?doi=10.14361/9783839447529-271)).
@@ -47,6 +47,9 @@ If any of these topics sounds interesting, feel free to reach out.
 # Recent news
 
 ## 2026
+
+### Dec 2026
+- My new preprint **"The Semantic Structure of Frame-Based Embedding Spaces"** is out! [arXiv](https://arxiv.org/abs/2612.17773)
 
 ### Nov 2026
 - My new preprint **"Visualising Conceptual Change through Discourse: A graph – based strategy"** is out! [XSci](https://xsci.com/preprint/doi/10.66977/xsci.2611.003i)
