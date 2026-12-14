@@ -8,6 +8,9 @@ permalink: /news/
 
 ## 2026
 
+### Dec 2026
+- My new preprint **"The Semantic Structure of Frame-Based Embedding Spaces"** is out! [arXiv](https://arxiv.org/abs/2612.17773)
+
 ### Nov 2026
 - My new preprint **"Visualising Conceptual Change through Discourse: A graph – based strategy"** is out! [XSci](https://xsci.com/preprint/doi/10.66977/xsci.2611.003i)
 
