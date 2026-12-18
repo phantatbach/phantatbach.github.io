@@ -9,6 +9,8 @@ permalink: /news/
 ## 2026
 
 ### Dec 2026
+- Our paper **“SynFlow: A Multidimensional Diachronic Semantic Analysis Toolkit”** was accepted at **EACL 2027**. [arXiv](https://arxiv.org/abs/2608.19472)
+
 - My new preprint **"The Semantic Structure of Frame-Based Embedding Spaces"** is out! [arXiv](https://arxiv.org/abs/2612.17773)
 
 ### Nov 2026
