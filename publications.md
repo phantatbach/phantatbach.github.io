@@ -6,6 +6,10 @@ permalink: /publications/
 
 # Publications
 
+## 2027
+
+* **Bách Phan-Tất, Kris Heylen, Dirk Geeraerts, Stefano De Pascale, and Dirk Speelman.** “SynFlow: A Multidimensional Diachronic Semantic Analysis Toolkit.” Accepted at *EACL 2027* (forthcoming). [arXiv](https://arxiv.org/abs/2608.19472)
+
 ## 2026
 
 * **Catherine Wong, Bách Phan-Tất, and Susan Fitzmaurice.** “Methods, Data, and Conceptual Change: Reflections from Two Quantitative Diachronic Case Studies.” *Journal of Open Humanities Data* 12 (2026). [DOI](https://doi.org/10.5334/johd.554)
@@ -34,8 +38,6 @@ permalink: /publications/
 
 * **Bách Phan-Tất, Kris Heylen, Dirk Geeraerts, Stefano De Pascale, Tung Kieu, and Dirk Speelman.** “The
 Linguistic Structure of Dependency-Conditioned Embeddings” arXiv preprint, 2026. [arXiv](https://arxiv.org/abs/2611.25909)
-
-* **Bách Phan-Tất, Kris Heylen, Dirk Geeraerts, Stefano De Pascale, and Dirk Speelman.** “SynFlow: A Multidimensional Diachronic Semantic Analysis Toolkit.” arXiv preprint, 2026. [arXiv](https://arxiv.org/abs/2608.19472)
 
 * **Duc Cao-Dinh, Khai Le-Duc, Anh Dao, Bách Phan-Tất, Chris Ngo, Duy M. H. Nguyen, Nguyen X. Khanh, and Thanh Nguyen-Tang.** “Audio-3DVG: Unified Audio–Point Cloud Fusion for 3D Visual Grounding.” arXiv preprint, 2025. [arXiv](https://arxiv.org/abs/2507.00669)
 
