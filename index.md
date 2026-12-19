@@ -10,7 +10,7 @@ permalink: /
 
 I am a PhD researcher in computational linguistics at the QLVL Research Group, KU Leuven, and a member of the Marie Skłodowska-Curie Doctoral Network CASCADE. My research focuses on **semantic and conceptual change**, particularly on how changes in meaning can be detected, modelled, and explained through linguistic behaviours.
 
-My current research spans three related lines. First, I work on **interpretable, theory-driven computational methods** for studying semantic change. Second, I develop **research software** for large-scale linguistic analysis. Third, I investigate how **data quality, annotation, task formulation, and methodological choices** interact and shape the conclusions drawn from computational models.
+My current research spans three related lines. First, I work on **interpretable, theory-driven computational methods** for modelling semantics and semantic change. Second, I develop **research software** for large-scale linguistic analysis. Third, I investigate how **data quality, annotation, task formulation, and methodological choices** interact and shape the conclusions drawn from computational models.
 
 Before joining KU Leuven, I completed an MSc in Linguistics at the University of Stirling (Scotland) and a BA in Finance at the Academy of Finance (Vietnam).  I have also had experience in applied NLP, working on speech recognition at what3words and Murf AI, large language models at Vbee and speech translation.
 
